@@ -1,0 +1,11 @@
+{
+  "name": "honcho-linksys",
+  "version": "0.1.0",
+  "description": "Persistent memory for Claude Code sessions via honcho.linksys.cloud",
+  "author": {
+    "name": "Linksys Jimmy"
+  },
+  "license": "MIT",
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": "./mcp-servers.json"
+}

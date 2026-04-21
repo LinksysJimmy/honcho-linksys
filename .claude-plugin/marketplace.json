@@ -1,0 +1,13 @@
+{
+  "name": "honcho-linksys",
+  "owner": {
+    "name": "Linksys Jimmy"
+  },
+  "plugins": [
+    {
+      "name": "honcho-linksys",
+      "source": ".",
+      "version": "0.1.0"
+    }
+  ]
+}
